@@ -41,6 +41,6 @@ Prop
 <h3 dir="ltr">4. Distribuição de Responsabilidades</h3>
 <p dir="ltr">Atividade realizada individualmente por Beatriz, responsável por todas as etapas: roteiro, storyboard, implementação no Alice 3 e gravação do vídeo explicativo.</p>
 <h3 dir="ltr">5. Link do arquivo do projeto Alice</h3>
-<p dir="ltr"
-</body>
+<p dir="ltr" https://drive.google.com/file/d/1kJkWFCO_GGgCanbFfNLEyRwpOo-UhD5x/view?usp=drive_link
+</body> https://drive.google.com/file/d/1kJkWFCO_GGgCanbFfNLEyRwpOo-UhD5x/view?usp=drive_link
 </html>
